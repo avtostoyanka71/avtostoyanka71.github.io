@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Официальная информация автостоянки РОО МГСА № 71: новости, предписания, документы и взносы.">
+  <title>Автостоянка РОО МГСА № 71 — официальный сайт</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Автостоянка № 71 — на главную">
+        <img class="brand-mark" src="./Gemini_Generated_Image.jpeg" alt="Логотип Автостоянки РОО МГСА № 71">
+        <span><strong>Автостоянка № 71</strong><small>РОО МГСА · официальный портал</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+      <div class="header-actions">
+        <a class="social-button telegram is-disabled" aria-disabled="true" title="Официальный канал пока не опубликован">Telegram <small>скоро</small></a>
+        <a class="social-button whatsapp is-disabled" aria-disabled="true" title="Официальный канал пока не опубликован">WhatsApp <small>скоро</small></a>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#news">Новости</a>
+        <a href="#prescriptions">Предписания</a>
+        <a href="#documents">Документы</a>
+        <a href="#contributions">Взносы</a>
+        <a href="#contact">Связаться с председателем</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="status-dot"></span> Официальная информация автостоянки</span>
+          <h1>Автостоянка<br>РОО МГСА № 71</h1>
+          <p>Новости, предписания, документы и информация о взносах — в одном месте.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#news">Последние новости</a>
+            <a class="button button-outline" href="#documents">Перейти к документам</a>
+          </div>
+        </div>
+        <img class="hero-logo" src="./Gemini_Generated_Image.jpeg" alt="Логотип Автостоянки РОО МГСА № 71">
+      </div>
+    </section>
+
+    <section class="container notice" aria-label="Каналы связи">
+      <div>
+        <span class="eyebrow eyebrow-blue">Оповещения</span>
+        <h2>Официальные каналы готовятся к запуску</h2>
+        <p>Ссылки на Telegram и WhatsApp появятся здесь после их подтверждения правлением.</p>
+      </div>
+      <div class="notice-actions">
+        <span class="social-button telegram is-disabled" aria-disabled="true">Telegram · скоро</span>
+        <span class="social-button whatsapp is-disabled" aria-disabled="true">WhatsApp · скоро</span>
+      </div>
+    </section>
+
+    <section class="section container" id="news">
+      <div class="section-heading">
+        <div><span class="eyebrow eyebrow-blue">Информационная доска</span><h2>Новости</h2></div>
+        <p>Публикации правления автостоянки</p>
+      </div>
+      <div class="card-grid" id="news-list" aria-live="polite"></div>
+    </section>
+
+    <section class="section section-muted" id="prescriptions">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow eyebrow-blue">Важная информация</span><h2>Предписания</h2></div>
+          <p>Актуальные и опубликованные предписания</p>
+        </div>
+        <div class="card-grid" id="prescriptions-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="documents">
+      <div class="section-heading">
+        <div><span class="eyebrow eyebrow-blue">Официальные файлы</span><h2>Документы</h2></div>
+        <p>Доступные для скачивания документы</p>
+      </div>
+      <div class="document-list" id="documents-list" aria-live="polite"></div>
+    </section>
+
+    <section class="section section-muted" id="contributions">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow eyebrow-blue">Информация о платежах</span><h2>Взносы</h2></div>
+          <p>Публикации и документы о взносах</p>
+        </div>
+        <div class="card-grid" id="contributions-list" aria-live="polite"></div>
+        <div class="contributions-documents" id="contributions-documents"></div>
+        <p class="notice-text">Платёжные реквизиты публикуются только в официальных документах правления.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <span class="eyebrow eyebrow-blue">Обращение к председателю</span>
+          <h2>Запросить оригинал документа</h2>
+          <p>Здесь можно запросить оригинал документа. Адрес для связи будет опубликован после того, как правление добавит официальный email в настройки сайта.</p>
+          <p class="form-note" id="contact-status" role="status"></p>
+        </div>
+        <form id="contact-form" class="form-grid">
+          <label>Ваше имя<input name="name" autocomplete="name" maxlength="100" required></label>
+          <label>Email для ответа<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label class="field-wide">Какой документ нужен?<input name="document" maxlength="200" required placeholder="Название или описание документа"></label>
+          <label class="field-wide">Комментарий (необязательно)<textarea name="message" rows="3" maxlength="2000"></textarea></label>
+          <button class="button button-primary field-wide" type="submit">Отправить запрос</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Автостоянка РОО МГСА № 71</strong><p>Официальный информационный портал</p></div>
+      <span class="footer-readonly">Информация для посетителей</span>
+    </div>
+  </footer>
+</body>
+</html>
